@@ -112,7 +112,7 @@ export default function LandingPage() {
           role: "Local Foodie",
           company: "Dubai Eateries",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-friends-date_23-2149073428.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-friends-date_23-2149073428.jpg?_wi=1",
         },
         {
           id: "2",
@@ -144,7 +144,7 @@ export default function LandingPage() {
           role: "Food Enthusiast",
           company: "Local Guide",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-friends-date_23-2149073428.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-friends-date_23-2149073428.jpg?_wi=2",
         },
       ]}
       title="What Our Guests Say: The Flawless Taste"
@@ -204,14 +204,14 @@ export default function LandingPage() {
           id: 1,
           title: "Affordable Delights",
           description: "Savor premium quality with prices ranging from AED 1–50, ensuring a delicious experience for every budget.",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-delicious-food-arrangement_23-2149182195.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-delicious-food-arrangement_23-2149182195.jpg?_wi=1",
           imageAlt: "Takeout box with grilled skewers",
         },
         {
           id: 2,
           title: "Excellent Take Out",
           description: "Enjoy our flawless skewers at home! Our efficient take-out service is highly praised by local guides for its speed and quality.",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-delicious-food-arrangement_23-2149182195.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-delicious-food-arrangement_23-2149182195.jpg?_wi=2",
           imageAlt: "Fast takeout service",
         },
       ]}
